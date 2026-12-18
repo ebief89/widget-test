@@ -66,5 +66,11 @@ document.getElementById("f").addEventListener("submit", async (e) => {
   }
 });
 </script>
+  } catch (err) {
+    add("خطای شبکه: " + err.message, "err");
+  }
+});
+</script>
+<script src="https://ai-assistant-platform.ebief89.workers.dev/v1/widget/w_bfe867d112914119bf862e010e671487/embed.js"></script>
 </body>
 </html>
